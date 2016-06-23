@@ -106,7 +106,11 @@ Go to [our latest releases](https://github.com/daytonpid/FireHawk/releases/lates
 
 7. Click `Write` and wait for the write to complete.
 
-8. Exit the imager and eject the SD card.
+8. `Exit` Win32DiskImager
+
+9. Select the SD card device in Windows Explorer and click `Eject`
+
+10. Remove the SD card.
 
 ### How to flash your SD card on Mac OS X
 
