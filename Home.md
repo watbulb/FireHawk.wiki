@@ -137,11 +137,11 @@ _**Note:** the **r** in the of=/dev/rdiskX part on the dd line which should spee
 
 1. Connect a SD card reader with the SD card inside.
 
-2. Open a terminal and enter: `sudo fdisk -l`.
+2. Use **fdisk** to identify the path to your SD card using the command line: `sudo fdisk -l`
 
-3. Identify the disk name of your SD card _e.g. `sdb`._
+3. You should see something like `/dev/sdb1` under _Device Boot_ in the **fdisk** output
 
-4. Unmount your SD card by using the disk identifier, to prepare for copying data to it: `sudo umount /dev/sd<disk letter from fdisk eg. sdb>`
+4. Unmount your SD card by using the disk identifier, to prepare for copying data to it. Be sure to **omit the trailing number**: E.g., `sudo umount /dev/sdb`
 
 5. Copy the data to your SD card: `xzcat /path/to/firehawk-<latest-version-number>.img.xz > /dev/sd<disk letter from fdisk>`
 
