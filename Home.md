@@ -135,18 +135,13 @@ _**Note:** the **r** in the of=/dev/rdiskX part on the dd line which should spee
 
 ### How to flash your SD card on Linux
 
-1. Connect a SD card reader with the SD card inside.
+1. Connect a SD card reader with an [initialized SD card](http://qdosmsq.dunbar-it.co.uk/blog/2013/06/noobs-for-raspberry-pi/) inside.
 1. Use **fdisk** to identify the path to your SD card using the command line: `sudo fdisk -l`
-
 1. You should see something like `/dev/sdb1` under _Device Boot_ in the **fdisk** output
-
 1. Unmount your SD card by using the disk identifier, to prepare for copying data to it. Be sure to **omit the trailing number**: E.g., `sudo umount /dev/sdb`
-
 1. Use **xzcat** to unzip and copy the downloaded image to your SD card: E.g., `xzcat ~/Downloads/firewhawk-0.2b.img.xz > /dev/sdb`
-
-6. Sync the written data: `sync`
-
-7. You can now eject you SD card by just removing it from the reader
+1. Sync the written data: `sync`
+1. You can now eject you SD card by just removing it from the reader
 
 ## After flashing
 
