@@ -143,7 +143,7 @@ _**Note:** the **r** in the of=/dev/rdiskX part on the dd line which should spee
 
 4. Unmount your SD card by using the disk identifier, to prepare for copying data to it. Be sure to **omit the trailing number**: E.g., `sudo umount /dev/sdb`
 
-5. Copy the data to your SD card: `xzcat /path/to/firehawk-<latest-version-number>.img.xz > /dev/sd<disk letter from fdisk>`
+5. Use **xzcat** to unzip and copy the downloaded image to your SD card: E.g., `xzcat ~/Downloads/firewhawk-0.2b.img.xz > /dev/sdb`
 
 6. Sync the written data: `sync`
 
